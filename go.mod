@@ -4,7 +4,7 @@ go 1.27.3
 
 require (
 	github.com/disintegration/imaging v1.6.2
-	github.com/egoist/mygo v0.10.0
+	github.com/egoist/mygo v0.11.1
 	github.com/ericpauley/go-quantize v0.0.0-20200331213906-ae555eb2afa4
 	github.com/gen2brain/webp v0.6.4
 	github.com/oneo-me/onevra/source v0.2026.19
